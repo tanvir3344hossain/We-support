@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>প্রফেশনাল পোর্টফোলিও — তোমার নাম</title>
+  <meta name="description" content="প্রফেশনাল ওয়েব পোর্টফোলিও — তোমার নাম | ওয়েব ডেভেলপার, ডিজাইনার, প্রজেক্টস">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--card:#071028;--muted:#9aa6b2;--accent:#06b6d4;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;color:#e6eef8;background:linear-gradient(180deg,#071029 0%,#071224 100%);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:1100px;margin:28px auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{font-weight:700;color:var(--accent);font-size:20px}
+    nav a{color:inherit;text-decoration:none;margin-left:16px;opacity:.9}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:20px;align-items:center}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:14px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:32px}
+    p.lead{color:var(--muted);margin-top:10px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#10b981);color:#021427;text-decoration:none;font-weight:700}
+    .profile-pic{width:100%;height:320px;border-radius:12px;background:linear-gradient(180deg,#123 0%,#234 100%);display:flex;align-items:center;justify-content:center;color:#cfeef7;font-weight:700;font-size:18px}
+    .skills{display:flex;flex-direction:column;gap:10px}
+    .skill{display:flex;flex-direction:column}
+    .bar{height:10px;background:rgba(255,255,255,0.05);border-radius:999px;overflow:hidden}
+    .bar > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7c3aed)}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .project-cover{height:140px;border-radius:10px;background:linear-gradient(180deg,#1a2 0%,#234 100%);display:flex;align-items:flex-end;padding:10px;color:#021427;font-weight:700}
+    .meta{color:var(--muted);font-size:14px}
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+    .grid-3{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .contact-form input, .contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.profile-pic{height:220px}}
+
+    /* small helper classes */
+    .muted{color:var(--muted)}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">তোমার নাম</div>
+      <nav>
+        <a href="#about">পরিচয়</a>
+        <a href="#projects">প্রজেক্ট</a>
+        <a href="#skills">স্কিল</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>হ্যালো, আমি তোমার নাম — ওয়েব ডেভেলপার</h1>
+        <p class="lead">আমি ইউজার-ফোকাসড ওয়েব অ্যাপ তৈরি করি, যা দ্রুত, সুন্দর ও রেসপন্সিভ। আমি HTML, CSS, JavaScript ও React ব্যবহার করে প্রজেক্ট বানাই।</p>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#projects">আমার কাজ দেখ</a>
+          <a class="tag" href="#contact">ইমেইল পাঠাও</a>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3>সম্পর্কে</h3>
+          <p class="muted">আমি তোমার ক্লাস/শিক্ষা এখানে লিখো। বর্তমানে তুমি কোন স্কিল নিয়ে কাজ করছো, তোমার লক্ষ্য কী — সংক্ষেপে এখানে লিখে দাও।</p>
+        </div>
+
+        <div style="margin-top:16px">
+          <h3 id="projects">প্রজেক্ট হাইলাইট</h3>
+          <div class="projects">
+            <div class="card">
+              <div class="project-cover">প্রজেক্ট ১</div>
+              <h4 style="margin:10px 0 6px">প্রজেক্ট নাম ১</h4>
+              <p class="meta">কী করা হয়েছে: ছোট বর্ণনা — টেকনোলজি: HTML, CSS, JS</p>
+              <div style="margin-top:8px"><a class="tag" href="#">লাইভ</a> <a class="tag" href="#">সোর্স</a></div>
+            </div>
+
+            <div class="card">
+              <div class="project-cover">প্রজেক্ট ২</div>
+              <h4 style="margin:10px 0 6px">প্রজেক্ট নাম ২</h4>
+              <p class="meta">কী করা হয়েছে: ছোট বর্ণনা — টেকনোলজি: React, Node</p>
+              <div style="margin-top:8px"><a class="tag" href="#">লাইভ</a> <a class="tag" href="#">সোর্স</a></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <aside class="card">
+        <div class="profile-pic">তোমার ছবি</div>
+        <div style="margin-top:14px">
+          <h3 id="skills">স্কিলস</h3>
+          <div class="skills">
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>HTML & CSS</strong><span class="muted">90%</span></div>
+              <div class="bar"><span style="width:90%"></span></div>
+            </div>
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>JavaScript</strong><span class="muted">80%</span></div>
+              <div class="bar"><span style="width:80%"></span></div>
+            </div>
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>React</strong><span class="muted">70%</span></div>
+              <div class="bar"><span style="width:70%"></span></div>
+            </div>
+            <div class="skill">
+              <div style="display:flex;justify-content:space-between"><strong>UX / UI</strong><span class="muted">65%</span></div>
+              <div class="bar"><span style="width:65%"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <h4>যোগাযোগ</h4>
+          <p class="muted">ইমেইল: example@mail.com<br>যোগাযোগ: +৮৮০-১XXXXXXXXX</p>
+          <div style="margin-top:10px;display:flex;gap:8px">
+            <a class="tag" href="#">GitHub</a>
+            <a class="tag" href="#">LinkedIn</a>
+          </div>
+        </div>
+
+      </aside>
+    </section>
+
+    <section class="card contact-form" id="contact" style="margin-top:18px">
+      <h3>কাজের জন্য যোগাযোগ করো</h3>
+      <p class="muted">নীচে নাম ও মেসেজ লিখে পাঠালে আমি তোমাকে উত্তর দেব (এই ফর্মটি ডেমো — সাবমিট করার জন্য ব্যাকএন্ড লাগবে)।</p>
+      <div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <input placeholder="তোমার নাম" />
+        <input placeholder="ইমেইল" />
+      </div>
+      <div style="margin-top:10px">
+        <textarea rows="5" placeholder="মেসেজ"></textarea>
+      </div>
+      <div style="margin-top:10px">
+        <a class="btn" href="#">সাবমিট (ডেমো)</a>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> তোমার নাম — প্রফেশনাল পোর্টফোলিও
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const href=a.getAttribute('href');
+        if(!href || href==='#') return;
+        e.preventDefault();
+        const id = href.slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+
+  
+</body>
+</html>
